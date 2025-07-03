@@ -1,0 +1,186 @@
+{
+    "success": true,
+    "message": "Document processed and EHR updated successfully",
+    "data": {
+        "patientDID": "did:hlf:org1:40630c67-ae0d-0385-2130-29c7edea85de",
+        "documentType": "blood_pressure_report",
+        "workflow": {
+            "step1_ehrRetrieval": {
+                "success": true,
+                "currentIPFSHash": "QmbnYrdJd6XwSQLkT6oSdWriSbyc89MwhVVSFQUJQx9RpH"
+            },
+            "step2_ipfsRetrieval": {
+                "success": true,
+                "ehrVersion": "unknown"
+            },
+            "step3_fieldMapping": {
+                "success": true,
+                "fieldsIdentified": 4
+            },
+            "step4_aiProcessing": {
+                "success": true,
+                "fieldsExtracted": 3,
+                "confidence": 0.85
+            },
+            "step5_ipfsUpload": {
+                "success": true,
+                "newIPFSHash": "QmPmqM7xKFM7kk5jzT3mV4tDnuZcN89hwFaFxDLetiGf5E"
+            },
+            "step6_blockchainUpdate": {
+                "success": true,
+                "updateResult": ""
+            }
+        },
+        "extractedData": {
+            "clinical_data.vitals.BP": "128/63",
+            "patient.name": "sarah smith",
+            "patient.dob": "09/10/1980"
+        },
+        "updatedEHR": {
+            "ipfsHash": "QmPmqM7xKFM7kk5jzT3mV4tDnuZcN89hwFaFxDLetiGf5E",
+            "version": 4,
+            "lastUpdated": "2025-06-28T11:04:35.981Z"
+        },
+        "aiInsights": {
+            "overallConfidence": 0.85,
+            "fieldsProcessed": 4,
+            "fieldsExtracted": 3,
+            "recommendations": [
+                "Missing critical fields: patient.gender, clinical_data.medications, clinical_data.allergies, clinical_data.vitals.Temperature. Consider manual review or document quality improvement.",
+                "Low critical field coverage. Verify document contains expected medical information."
+            ],
+            "riskFlags": []
+        },
+        "auditTrail": {
+            "timestamp": "2025-06-28T11:04:35.980Z",
+            "action": "document_processed_and_ehr_updated",
+            "documentType": "blood_pressure_report",
+            "fieldsExtracted": {
+                "clinical_data.vitals.BP": "128/63",
+                "patient.name": "sarah smith",
+                "patient.dob": "09/10/1980"
+            },
+            "extractionConfidence": 0.85,
+            "oldIPFSHash": "QmbnYrdJd6XwSQLkT6oSdWriSbyc89MwhVVSFQUJQx9RpH",
+            "newIPFSHash": "QmPmqM7xKFM7kk5jzT3mV4tDnuZcN89hwFaFxDLetiGf5E",
+            "uploaderDID": "did:doctor:smith456",
+            "aiExplanation": {
+                "extraction_id": "xai_20250628_163431",
+                "timestamp": "2025-06-28T16:34:31.862136",
+                "total_fields_attempted": 4,
+                "total_fields_extracted": 3,
+                "overall_confidence": 0.85,
+                "extraction_evidence": [
+                    {
+                        "field_name": "clinical_data.vitals.BP",
+                        "extracted_value": "128/63",
+                        "pattern_used": "Unknown pattern",
+                        "text_match": "128/63",
+                        "context_window": "Blood pressure Chart\nPatient Information\n« Full Na",
+                        "confidence_score": 0.85,
+                        "position_in_text": 0,
+                        "reasoning": "Field 'clinical_data → vitals → BP' extracted with high confidence (0.85). Value extracted using regex pattern matching. Found in context: '...Blood pressure Chart\nPatient Information\n« Full Na...'. Format validation passed. High confidence due to clear pattern match and medical context."
+                    },
+                    {
+                        "field_name": "patient.name",
+                        "extracted_value": "sarah smith",
+                        "pattern_used": "(?:patient\\s+name|full\\s+name|name)\\s*[:\\-]\\s*([a-zA-Z\\s]+)",
+                        "text_match": "full name: sarah smith\n",
+                        "context_window": "Blood pressure Chart\nPatient Information\n« Full Name: Sarah Smith\n© Date of Birth: 09 7090/19",
+                        "confidence_score": 0.85,
+                        "position_in_text": 43,
+                        "reasoning": "Field 'patient → name' extracted with high confidence (0.85). Value extracted using regex pattern matching. Found in context: '...Blood pressure Chart\nPatient Information\n« Full Na...'. High confidence due to clear pattern match and medical context."
+                    },
+                    {
+                        "field_name": "patient.dob",
+                        "extracted_value": "09/10/1980",
+                        "pattern_used": "Unknown pattern",
+                        "text_match": "09/10/1980",
+                        "context_window": "Blood pressure Chart\nPatient Information\n« Full Na",
+                        "confidence_score": 0.85,
+                        "position_in_text": 0,
+                        "reasoning": "Field 'patient → dob' extracted with high confidence (0.85). Value extracted using regex pattern matching. Found in context: '...Blood pressure Chart\nPatient Information\n« Full Na...'. Format validation passed. High confidence due to clear pattern match and medical context."
+                    }
+                ],
+                "quality_assessment": {
+                    "text_quality": {
+                        "length": 659,
+                        "word_count": 107,
+                        "avg_word_length": 5.168224299065421,
+                        "medical_keywords_count": 14,
+                        "structured_indicators": 10,
+                        "quality_score": 1
+                    },
+                    "field_coverage": {
+                        "total_extracted": 3,
+                        "critical_fields_extracted": 3,
+                        "critical_coverage_ratio": 0.42857142857142855,
+                        "field_categories": {
+                            "demographics": 2,
+                            "vitals": 1,
+                            "medications": 0,
+                            "lab_results": 0,
+                            "care_plan": 0,
+                            "other": 0
+                        }
+                    },
+                    "confidence_distribution": {
+                        "mean": 0.85,
+                        "min": 0.85,
+                        "max": 0.85,
+                        "high_confidence_count": 3,
+                        "medium_confidence_count": 0,
+                        "low_confidence_count": 0
+                    },
+                    "critical_fields_extracted": {
+                        "patient.name": {
+                            "extracted": true,
+                            "value": "sarah smith",
+                            "importance": "critical"
+                        },
+                        "patient.dob": {
+                            "extracted": true,
+                            "value": "09/10/1980",
+                            "importance": "critical"
+                        },
+                        "patient.gender": {
+                            "extracted": false,
+                            "value": "",
+                            "importance": "critical"
+                        },
+                        "clinical_data.medications": {
+                            "extracted": false,
+                            "value": "",
+                            "importance": "critical"
+                        },
+                        "clinical_data.allergies": {
+                            "extracted": false,
+                            "value": "",
+                            "importance": "critical"
+                        },
+                        "clinical_data.vitals.BP": {
+                            "extracted": true,
+                            "value": "128/63",
+                            "importance": "critical"
+                        },
+                        "clinical_data.vitals.Temperature": {
+                            "extracted": false,
+                            "value": "",
+                            "importance": "critical"
+                        }
+                    },
+                    "extraction_consistency": {
+                        "issues_found": 0,
+                        "issues": [],
+                        "consistency_score": 1
+                    }
+                },
+                "recommendations": [
+                    "Missing critical fields: patient.gender, clinical_data.medications, clinical_data.allergies, clinical_data.vitals.Temperature. Consider manual review or document quality improvement.",
+                    "Low critical field coverage. Verify document contains expected medical information."
+                ],
+                "risk_flags": []
+            }
+        }
+    }
+}%

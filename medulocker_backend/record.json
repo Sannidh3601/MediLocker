@@ -1,0 +1,240 @@
+{
+  "ehr_id": "ehr-2025-0001",
+  "timestamp": "2025-06-01T10:30:00Z",
+  "patient": {
+    "uhid": "123456789012",
+    "name": "Rajesh Kumar",
+    "dob": "1985-06-15",
+    "gender": "male",
+    "phone": "+91-9876543210",
+    "email": "rajesh@example.com",
+    "address": "123 MG Road, Bengaluru, KA, India",
+    "emergency_contact": "+91-9000000000",
+    "biometric_hash": "hash_fingerprint_xyz"
+  },
+  "longitudinal_history": {
+    "prenatal": {
+      "pregnancy_status": "No records",
+      "risk_factors": []
+    },
+    "childhood_immunization": [
+      {
+        "vaccine": "BCG",
+        "code": "J07AN01",
+        "date": "1990-01-10",
+        "status": "completed"
+      }
+    ],
+    "adult_medical_history": [
+      {
+        "condition": "Hypertension",
+        "icd10": "I10",
+        "snomed": "38341003",
+        "diagnosis_date": "2018-01-01",
+        "notes": "Salt restriction, medication"
+      }
+    ]
+  },
+  "clinical_data": {
+    "vitals": {
+      "BP": "120/80",
+      "Temperature": "98.6F"
+    },
+    "medications": [
+      {
+        "name": "Paracetamol",
+        "dosage": "500mg"
+      }
+    ],
+    "allergies": ["Penicillin"],
+    "immunizations": [
+      {
+        "vaccine": "Hepatitis B",
+        "date": "2020-01-01"
+      }
+    ],
+    "procedures": [
+      {
+        "procedure": "Appendectomy",
+        "date": "2019-05-10"
+      }
+    ]
+  },
+  "care_plan": {
+    "encounter_id": "enc-2024-001",
+    "type": "Outpatient",
+    "date": "2024-04-15",
+    "goal": "Manage Hypertension",
+    "planned_activities": ["Take BP daily", "Walk 30 mins"],
+    "timeline": "3 months",
+    "care_team": [
+      {
+        "name": "Dr. Sharma",
+        "role": "Cardiologist"
+      }
+    ]
+  },
+  "family_history": {
+    "father": {
+      "condition": "Diabetes mellitus",
+      "icd10": "E11",
+      "onset_age": 45,
+      "genetic_condition": "Thalassemia minor",
+      "test_date": "2023-11-30",
+      "report_reference": "ipfs://bafybeia123abc"
+    }
+  },
+  "sdoh": {
+    "housing_status": "Stable",
+    "food_insecurity": false,
+    "education_level": "Secondary School",
+    "employment_status": "Self-employed",
+    "income_bracket": "Lower-Middle",
+    "primary_language": "hi"
+  },
+  "advance_directives": {
+    "dnr": true,
+    "organ_donor": false,
+    "directive_document": "ipfs://bafybeidoc123",
+    "witness_signature": "sig:09afc8...",
+    "effective_date": "2024-01-01",
+    "revocation_date": null
+  },
+  "eprescription": {
+    "rx_id": "rx-9876-5432",
+    "date": "2025-06-01",
+    "drug": "Paracetamol 500mg",
+    "dosage": "Take 1 tab twice a day after meals",
+    "duration": 5,
+    "prescriber_id": "doctor-ABHA-112233",
+    "digital_signature": "hash:f123...abcd",
+    "insurance_scheme": "PM-JAY"
+  },
+  "multimodal_data": {
+    "structured": {
+      "lab_results": {
+        "test_name": "HbA1c",
+        "value": "6.5%",
+        "loinc_code": "4548-4",
+        "date": "2025-05-12"
+      },
+      "reports": {
+        "CBC": {
+          "WBC": "5.2",
+          "RBC": "4.5"
+        }
+      }
+    },
+    "unstructured": {
+      "clinical_notes": "S: Patient reports headache...",
+      "radiology_reports": "Chest X-ray shows clear lungs...",
+      "patient_summary": "Felt tired post lunch every day..."
+    },
+    "iot_data": {
+      "wearables": {
+        "steps": 10234,
+        "HR": 72
+      },
+      "remote_metrics": {
+        "SpO2": 98,
+        "Glucose": 110
+      },
+      "imaging_device_path": "dicom://hospital/xray/1234.dcm"
+    }
+  },
+  "public_health_reporting": {
+    "disease": "Tuberculosis",
+    "icd10": "A15.0",
+    "notification_type": "Initial",
+    "report_date": "2025-06-01",
+    "facility_id": "HSPT-KA-0042",
+    "case_category": "Confirmed",
+    "pregnancy_status": true,
+    "death_outcome": false,
+    "location": {
+      "state": "KA",
+      "coordinates": "13.0827°N, 80.2707°E"
+    },
+    "notifiable_disease": true,
+    "contact_tracing_initiated": true
+  },
+  "legal_compliance": {
+    "pndt_consent": true,
+    "pndt_report_reference": "ipfs://bafybei-000fdultrasound",
+    "imaging_purpose": "Clinical",
+    "facility_registration": "CEA-KA-154-A1",
+    "establishment_type": "AYUSH-Integrated Clinic",
+    "ayush_data_present": true,
+    "practitioner_registration_id": "KMC/MBBS/2015/0467",
+    "imaging_tags_present": true,
+    "geo_tagged_location": "12.972442°N, 77.580643°E",
+    "ayush_method_type": "Ayurveda"
+  },
+  {
+  "audit_trail": [
+    {
+      "log_id": "audit-001",
+      "timestamp": "2025-05-20T10:20:00Z",
+      "accessed_by": "Doctor#102",
+      "action": "view",
+      "reason": "Emergency care access"
+    },
+    {
+      "log_id": "audit-002",
+      "timestamp": "2025-05-21T09:00:00Z",
+      "accessed_by": "Patient Portal",
+      "action": "download",
+      "reason": "Personal record review"
+    }
+  ],
+  "security_compliance": {
+    "encryption": "AES-256-GCM-SHA3",
+    "authentication": "OAuth2.0",
+    "rbac": "Role-Based Access Control (NIST SP 800-162)",
+    "ledger_integrity": "sha3-verified"
+  },
+  "interoperability": {
+    "api_endpoints": {
+      "patient_lookup": "/fhir/Patient?identifier=ABHA|123456789012",
+      "lab_submission": "/fhir/Observation"
+    },
+    "terminologies": {
+      "snomed": "44054006",
+      "loinc": "4548-4",
+      "icd10": "E11"
+    },
+    "dicom_web_url": "dicomweb://hospital/radiology/xray-001"
+  },
+  "consent_management": {
+    "consent_id": "consent-2025-0001",
+    "status": "active",
+    "patient_abha": "123456789012",
+    "scope": "clinical",
+    "actors": [
+      {
+        "role": "Primary Care Provider",
+        "id": "doctor-ABHA-112233"
+      }
+    ],
+    "signed_timestamp": "2025-05-20T09:30:00Z",
+    "blockchain_tx": "hlf_tx_hash_abc123xyz"
+  },
+  "ai_clinical_decision_support": {
+    "risk_scores": [
+      {
+        "condition": "Cardiovascular Disease",
+        "score": 0.73,
+        "generated_on": "2025-05-30"
+      }
+    ],
+    "decision_support": [
+      {
+        "trigger": "HbA1c > 6.5%",
+        "recommendation": "Consider initiating insulin therapy"
+      }
+    ]
+  }
+}
+
+}
+

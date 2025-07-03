@@ -1,0 +1,30 @@
+
+    PATIENT MEDICAL REPORT
+    =====================
+    
+    Patient Name: Alice Johnson
+    Date of Birth: 22/08/1990
+    Age: 33 years
+    Gender: Female
+    Phone: +1-555-987-6543
+    Email: alice.johnson@email.com
+    
+    VITAL SIGNS:
+    Blood Pressure: 118/75 mmHg
+    Temperature: 98.4°F
+    
+    MEDICATIONS:
+    - Metformin 500mg twice daily
+    - Lisinopril 5mg daily
+    
+    ALLERGIES:
+    - Shellfish
+    - Penicillin
+    
+    LAB RESULTS:
+    Test: Hemoglobin A1c
+    Value: 6.8%
+    
+    Visit Type: Routine Check-up
+    Visit Date: 28/06/2025
+    
